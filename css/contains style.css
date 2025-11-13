@@ -1,0 +1,139 @@
+*{
+    padding:0;
+    margin:0;
+    box-sizing: border-box;
+    
+}
+
+.menue{
+    background-color: white;
+    position: fixed;
+    left:0;
+    top:0;
+    right:0;
+    padding:0;
+    
+}
+
+
+ul{
+    
+    list-style: none;
+    display:flex;
+    justify-content: space-around;
+}
+
+a{
+    text-decoration: none;
+    color:black;
+    font-weight:600;
+}
+a:hover{
+    background-color:(255,255,255,0.08);
+    transform:translateY(-2px) ;
+    
+}
+
+.hero{
+    height:500px;
+    background-image: url("../images/Hero.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+button{
+    background-color: gold;
+    border-radius:10px;
+    transform:translateY(-6px);
+}
+.heading{
+   text-align:center;
+   padding-top:200px;
+}
+
+button{
+margin-left:600px;
+padding:10px 20px;
+margin-top: 20px;
+
+}
+
+.artifacts{
+    padding:200px;
+
+}
+
+.continar-card{
+    display:flex;
+    justify-content: space-between;
+}
+
+.card{
+    margin-left:30px;
+    
+    
+    
+}
+.card h3{
+    text-align:center;
+    color:gray;
+}
+.artifacts h2{
+    text-align:center;
+    padding-bottom:50px;
+}
+
+.card:hover{
+    transform:scale(1.2);
+    
+    box-shadow:inset;
+
+}
+
+.heading h1{
+    color:white;
+}
+
+.continar-gallery{
+    display:grid;
+    grid-template-columns: repeat(3,1fr);
+    gap:10px;
+}
+
+.gallery img{
+    border-radius:10px;
+
+}
+
+.gallery :hover{
+    box-shadow:inset;
+}
+
+.continar h2{
+    color:black;
+    text-align:center;
+    margin-bottom:50px;
+}
+.gallery img:hover{
+    transform:rotate(100deg);
+    transition:0.5s;
+
+}
+
+footer {
+    display:flex;
+    justify-content:space-between;
+    padding: 3rem 0;
+    color:orange;
+    background-color: black;
+}
+
+
+
+
+
+
+
+
+
